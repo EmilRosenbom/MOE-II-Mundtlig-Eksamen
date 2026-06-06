@@ -64,7 +64,6 @@ header p{font-size:11px;color:#94a3b8;margin-top:2px}
 .sempty p{font-size:14px}
 footer{text-align:center;padding:24px;font-size:11px;color:#94a3b8;border-top:1px solid #e2e8f0;margin-top:20px}
 </style>
-<script async src="https://cloud.umami.is/script.js" data-website-id="a4353526-25ee-4ed6-aeea-9d853e5c1025"></script>
 </head>
 <body>
 
@@ -87,11 +86,11 @@ footer{text-align:center;padding:24px;font-size:11px;color:#94a3b8;border-top:1p
 </header>
 
 <div class="tab-bar">
-  <button class="tab-btn active" id="t1" onclick="tab('spg')">📋 Spørgsmål</button>
-  <button class="tab-btn" id="t2" onclick="tab('search')">🔍 Søg i slides</button>
+  <button class="tab-btn" id="t1" onclick="tab('spg')">📋 Spørgsmål</button>
+  <button class="tab-btn active" id="t2" onclick="tab('search')">🔍 Søg i slides</button>
 </div>
 
-<div id="spg-tab">
+<div id="spg-tab" style="display:none">
   <div class="filter-bar">
     <span style="font-size:12px;color:#94a3b8;font-weight:600;margin-right:4px">FILTER:</span>
     <button class="fbtn active" onclick="filt('alle',event)">Alle (15)</button>
@@ -102,7 +101,7 @@ footer{text-align:center;padding:24px;font-size:11px;color:#94a3b8;border-top:1p
   <div class="grid" id="grid"></div>
 </div>
 
-<div id="search-tab" style="display:none">
+<div id="search-tab">
   <div class="swrap">
     <input type="text" id="sbox" placeholder="Søg fx 'Decision Management', 'Transfer Pricing', 'moral hazard'…" oninput="search()">
     <div class="shint">Søger i 363 slides på tværs af alle 16 forelæsnings-PP'er</div>
